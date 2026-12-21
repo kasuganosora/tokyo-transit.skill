@@ -79,4 +79,4 @@ node scripts/odpt_query.js odpt:TrainLocation 'odpt:railway=odpt.Railway:TokyoMe
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE)
